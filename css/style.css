@@ -1,0 +1,124 @@
+/* Font & Background Utama */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, sans-serif;
+  background: linear-gradient(135deg, #ffccf9 0%, #ff9ec3 100%); /* Pink cerah lembut */
+  color: #2d3748;
+  padding-bottom: 2rem;
+}
+
+/* Judul Utama */
+h1 {
+  color: #8a0a50; /* Merah muda tua untuk kontras */
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.4);
+}
+
+/* Input & Select */
+.form-select, .form-range {
+  border: 1px solid #f4a4d1;
+  border-radius: 8px;
+  padding: 0.5rem;
+  background-color: white;
+  transition: all 0.2s ease;
+}
+
+.form-select:focus, .form-range:focus {
+  box-shadow: 0 0 0 3px rgba(239, 68, 130, 0.25);
+  border-color: #e94e93;
+  outline: none;
+}
+
+/* Card Styling */
+.card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(239, 68, 130, 0.12);
+  border: 1px solid rgba(255, 204, 249, 0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin-bottom: 1.5rem;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(239, 68, 130, 0.18);
+}
+
+/* Card Header: Tetap kontras dan menarik */
+.card-header {
+  background: linear-gradient(to right, #e94e93, #ff7eb3);
+  color: white;
+  font-weight: 600;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  padding: 1rem 1.25rem;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.card-body {
+  padding: 1.25rem;
+}
+
+/* Insight Text */
+.card-body p {
+  color: #5a5a5a;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+/* Range Input Styling */
+input[type="range"] {
+  -webkit-appearance: none;
+  width: 100%;
+  height: 6px;
+  background: #fdd7e9;
+  border-radius: 3px;
+  outline: none;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #e94e93;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(233, 78, 147, 0.4);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #e94e93;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(233, 78, 147, 0.4);
+}
+
+/* Accent Text */
+#rangeValue {
+  font-weight: 600;
+  color: #e94e93;
+}
+
+/* Google Font (opsional tapi disarankan) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .card-header {
+    font-size: 1rem;
+  }
+}
